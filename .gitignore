@@ -1,0 +1,27 @@
+# IDE
+.idea/
+.vs/
+.vscode/
+
+# .NET backend
+safe_drive_api/bin/
+safe_drive_api/obj/
+safe_drive_api/*.db
+safe_drive_api/*.db-shm
+safe_drive_api/*.db-wal
+safe_drive_api/wwwroot/uploads/*
+!safe_drive_api/wwwroot/uploads/.gitkeep
+
+# Flutter app
+safe_drive/.dart_tool/
+safe_drive/build/
+safe_drive/.flutter-plugins
+safe_drive/.flutter-plugins-dependencies
+safe_drive/.packages
+safe_drive/.pub-cache/
+safe_drive/.pub/
+safe_drive/android/.gradle/
+safe_drive/android/local.properties
+safe_drive/windows/flutter/ephemeral/
+safe_drive/linux/flutter/ephemeral/
+safe_drive/macos/Flutter/ephemeral/

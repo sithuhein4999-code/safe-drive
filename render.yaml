@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: safe-drive-api
+    runtime: docker
+    rootDir: safe_drive_api
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: DATABASE_URL
+        sync: false
+      - key: Jwt__Key
+        generateValue: true

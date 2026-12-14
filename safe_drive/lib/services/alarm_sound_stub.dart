@@ -1,0 +1,2 @@
+void playEmergencySiren() {}
+void stopEmergencySiren() {}
